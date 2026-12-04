@@ -14,7 +14,7 @@ Fitur:
   8. Penyimpanan data ke JSON dan file TXT yang mudah dibaca
 
 Jalankan: python study_lecture_tracker.py
-"""
+""
 
 import json
 import os
